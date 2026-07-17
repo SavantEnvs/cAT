@@ -1,0 +1,6 @@
+project: savantenvs/cAT
+target: fuzz_parse
+
+cmds:
+  - cmd: /mayhem/fuzz_parse
+    libfuzzer: true
